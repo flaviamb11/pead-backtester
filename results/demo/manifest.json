@@ -1,0 +1,52 @@
+{
+  "source": "SYNTHETIC DEMO | seed=42, injected daily drift=0.00050",
+  "holdout_start": "2021-12-31",
+  "configurations": {
+    "PEAD_5D": {
+      "holding": 5,
+      "threshold": 0.05,
+      "min_expected_eps": 0.01,
+      "cost_bps": 10,
+      "borrow_bps_annual": 100,
+      "gross_limit": 1.0,
+      "position_limit": 0.15,
+      "mode": "long-short",
+      "risk_free_annual": 0.0
+    },
+    "PEAD_10D": {
+      "holding": 10,
+      "threshold": 0.05,
+      "min_expected_eps": 0.01,
+      "cost_bps": 10,
+      "borrow_bps_annual": 100,
+      "gross_limit": 1.0,
+      "position_limit": 0.15,
+      "mode": "long-short",
+      "risk_free_annual": 0.0
+    },
+    "PEAD_20D": {
+      "holding": 20,
+      "threshold": 0.05,
+      "min_expected_eps": 0.01,
+      "cost_bps": 10,
+      "borrow_bps_annual": 100,
+      "gross_limit": 1.0,
+      "position_limit": 0.15,
+      "mode": "long-short",
+      "risk_free_annual": 0.0
+    },
+    "PEAD_60D": {
+      "holding": 60,
+      "threshold": 0.05,
+      "min_expected_eps": 0.01,
+      "cost_bps": 10,
+      "borrow_bps_annual": 100,
+      "gross_limit": 1.0,
+      "position_limit": 0.15,
+      "mode": "long-short",
+      "risk_free_annual": 0.0
+    }
+  },
+  "benchmark": "synthetic equal-weight universe",
+  "annualization_sessions": 252
+}

@@ -1,0 +1,4 @@
+date,ticker,actual_eps,expected_eps
+2024-01-16,FICTION_A,1.15,1
+2024-01-26,FICTION_B,0.8,1
+2024-03-12,FICTION_A,1.25,1
