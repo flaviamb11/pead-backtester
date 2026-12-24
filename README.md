@@ -1,5 +1,7 @@
 # PEAD | Quantitative Research Backtester
 
+[GitHub repository](https://github.com/flaviamb11/pead-backtester) · [Design](#software-architecture) · [Results](#synthetic-demonstration-default-configuration) · [Raw metrics](results/demo/metrics.csv)
+
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB)
 ![Research](https://img.shields.io/badge/Data-Synthetic%20demo-orange)
 ![CI](https://github.com/flaviamb11/pead-backtester/actions/workflows/test.yml/badge.svg)
@@ -7,6 +9,8 @@
 A modular Python research framework for testing post-earnings announcement drift (PEAD): whether stocks continue moving in the direction of their earnings surprise after an announcement. Includes a cost-aware portfolio engine, risk constraints, statistical validation, sensitivity studies, reproducible reports, and an interactive Streamlit dashboard.
 
 > **Research status:** The bundled results use a fictional 30-stock universe, 2015–2024, with 1,200 generated earnings events and deliberately injected drift. No actual S&P 500 prices, earnings data, constituent history, or empirical trading results are included. Historical CSV ingestion is implemented and tested with fictional schema examples. Results are for educational research and are not investment advice.
+
+**What the simulation showed.** The 20-day holding period had the highest annualized return of the four strategies (5.65%). The fictional benchmark returned 4.37% with a slightly higher Sharpe ratio (1.00 versus 0.99) and a smaller maximum drawdown (10.13% versus 10.82%). The strategy paid simulated trading costs while the benchmark was cost-free. The generator deliberately adds drift, so this comparison tests the implementation and cannot establish a trading edge.
 
 ![Synthetic example: portfolio growth and drawdown](results/demo/performance.png)
 
@@ -120,15 +124,3 @@ Each run exports metrics, equity paths, daily returns, risk exposures, daily tur
 
 Important limitations include nonstationarity, correlated events, omitted risk factors, repeated parameter comparisons, potential look-ahead in vendor inputs, survivorship and delisting bias, simplified borrow costs, lack of intraday execution, market impact, borrow availability, and margin rules. No hypothesis test establishes causality or guarantees profitable trading. Benchmark alpha is a descriptive single-factor intercept, not multifactor abnormal performance.
 
-## Deploy a demo for recruiters
-
-1. Push the project to [flaviamb11/pead-backtester](https://github.com/flaviamb11/pead-backtester).
-2. Open [Streamlit Community Cloud](https://share.streamlit.io/) and sign in with GitHub.
-3. Create an app from the repository, branch `main`, with main file `dashboard.py`. Requirements are defined in `requirements.txt`.
-4. Check the deployed interface, then link the actual public app URL and GitHub repository from your résumé. Keep synthetic-data disclosures visible. Do not upload confidential or licensed data to a public app.
-
-The repository can also be installed as a package with `python -m pip install -e ".[dashboard]"` and executed with `pead-backtest --demo`.
-
-## Suggested interview discussion
-
-Explain why next-session execution prevents same-day look-ahead, how short borrow costs and price drift affect turnover, why overlapping event signals require a policy, and why a synthetic experiment cannot establish a real trading edge. Discuss what historical data and additional robustness tests would be necessary next.
