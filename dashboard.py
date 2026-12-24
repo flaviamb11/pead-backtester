@@ -10,6 +10,7 @@ from pead.metrics import drawdown
 st.set_page_config(page_title="PEAD | Quantitative Research", page_icon="📈", layout="wide")
 st.title("Post-earnings announcement drift")
 st.caption("SYSTEMATIC EQUITIES RESEARCH  /  PYTHON BACKTESTING FRAMEWORK")
+st.markdown("[View code and methodology on GitHub ↗](https://github.com/flaviamb11/pead-backtester#readme)")
 with st.sidebar:
     st.header("Data and strategy")
     mode = st.radio("Data source", ["Synthetic demo", "Historical CSV upload"])
